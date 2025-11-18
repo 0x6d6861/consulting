@@ -22,7 +22,7 @@
 		"dotenv": "^17.2.1",
 		"envalid": "^8.1.0",
 		"hono": "^4.9.2",
-		"hono-openapi": "^0.4.8",
+		"hono-openapi": "^1.1.1",
 		"vite-tsconfig-paths": "^5.1.4",
 		"zod": "^3.25.76",
 		"zod-openapi": "^4.2.4"
