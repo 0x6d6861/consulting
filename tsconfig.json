@@ -1,0 +1,31 @@
+{
+	"compilerOptions": {
+		"jsx": "react-jsx",
+		"target": "ESNext",
+		"module": "commonjs",
+		"baseUrl": ".",
+		"paths": {
+			"@/*": ["src/*"]
+		},
+
+		"moduleResolution": "Node",
+		"outDir": "dist",
+		"importsNotUsedAsValues": "remove",
+		"esModuleInterop": true,
+		"skipLibCheck": true,
+		"strict": true,
+		"strictNullChecks": true,
+		"forceConsistentCasingInFileNames": true,
+		"types": ["vitest/globals"],
+		"resolveJsonModule": true,
+		"sourceMap": true,
+		"inlineSources": true,
+
+		// Set `sourceRoot` to  "/" to strip the build path prefix
+		// from generated source code references.
+		// This improves issue grouping in Sentry.
+		"sourceRoot": "/"
+	},
+	"include": ["env.d.ts", "src/**/*"],
+	"exclude": ["node_modules"]
+}

@@ -1,0 +1,49 @@
+{
+	"name": "template-be",
+	"type": "module",
+	"scripts": {
+		"dev": "tsx watch src/server.ts",
+		"build": "tsup",
+		"start": "node dist/server.cjs",
+		"lint": "npx @biomejs/biome check --write",
+		"postinstall": "npx typesync",
+		"prepare": "husky",
+		"test": "vitest"
+	},
+	"dependencies": {
+		"@hono/event-emitter": "^2.0.0",
+		"@hono/node-server": "^1.19.0",
+		"@hono/otel": "^0.5.0",
+		"@hono/zod-validator": "^0.4.3",
+		"@opentelemetry/sdk-node": "^0.203.0",
+		"@scalar/hono-api-reference": "^0.9.13",
+		"@scalar/openapi-to-markdown": "^0.2.26",
+		"@valibot/to-json-schema": "^1.3.0",
+		"dotenv": "^17.2.1",
+		"envalid": "^8.1.0",
+		"hono": "^4.9.2",
+		"hono-openapi": "^0.4.8",
+		"vite-tsconfig-paths": "^5.1.4",
+		"zod": "^3.25.76",
+		"zod-openapi": "^4.2.4"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "2.2.0",
+		"@types/node": "^24.3.0",
+		"husky": "^9.1.7",
+		"tsup": "^8.5.0",
+		"tsx": "^4.7.1",
+		"typescript": "^5.8.3",
+		"typesync": "^0.14.3",
+		"vitest": "^3.2.4"
+	},
+	"tsup": {
+		"entry": [
+			"src/server.ts"
+		],
+		"splitting": true,
+		"sourcemap": true,
+		"clean": true
+	},
+	"packageManager": "npm@11.4.1+sha512.fcee43884166b6f9c5d04535fb95650e9708b6948a1f797eddf40e9778646778a518dfa32651b1c62ff36f4ac42becf177ca46ca27d53f24b539190c8d91802b"
+}
